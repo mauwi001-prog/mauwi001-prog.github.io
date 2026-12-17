@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Clipper Studio</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <a class="name" href="index.html">Clipper Studio</a>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Effective date: 17 December 2026 · Operator: Mauwi001 · Contact: <a href="mailto:mauwi001@gmail.com">mauwi001@gmail.com</a></p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li><b>Clipper runs on your computer.</b> Clipper Studio ("Clipper") is a desktop app. The operator runs no servers for it and receives none of your data.</li>
+    <li><b>The operator doesn't sell, rent or share your data</b>, and Clipper contains no analytics, tracking or advertising.</li>
+    <li><b>Clipper itself transmits data only to the services you use with it, and only to do what you ask.</b>
+      <ul>
+        <li>To <b>TikTok</b> when you connect your account, post, or check a post.</li>
+        <li>To <b>Google/YouTube</b> if you connect a YouTube channel.</li>
+        <li>Through <b>Cloudflare</b> if you turn on phone access.</li>
+      </ul>
+      Each service handles that data under its own privacy policy. The details are below.</li>
+  </ul>
+
+  <h2>Information Clipper receives from TikTok</h2>
+  <p>When you connect your TikTok account with TikTok Login Kit and grant permission, Clipper receives:</p>
+  <ul>
+    <li><b>Account basics</b> (scope <code>user.info.basic</code>): your TikTok open ID, display name and avatar image URL. Clipper stores these to show which account is connected.</li>
+    <li><b>Creator posting settings</b> (scope <code>video.publish</code>), requested each time you open the post form and again just before a post is sent:
+      <ul>
+        <li>your nickname, username and avatar image URL;</li>
+        <li>the privacy options available to your account;</li>
+        <li>whether comments, duets and stitches are turned off;</li>
+        <li>the maximum video length you can post.</li>
+      </ul>
+      Clipper stores only your nickname and username. The rest is used for that post and not kept.</li>
+    <li><b>Post status</b> for posts made through Clipper (scope <code>video.publish</code> or <code>video.upload</code>): TikTok's processing status, how much of the upload TikTok received, any failure reason, and the public post ID once a post is public.</li>
+    <li><b>Linked posts</b>, only if you enable "Link existing posts" (scope <code>video.list</code>). For a post ID you enter, and later to check that the post still exists, TikTok returns:
+      <ul>
+        <li>the post's ID, title or description, share link, creation time and duration.</li>
+      </ul>
+      Clipper stores the ID, the description and the share link.</li>
+    <li><b>Access and refresh tokens</b> issued by TikTok, plus your open ID, the permissions you granted and when the connection expires. These let Clipper act for you within the permissions you granted.</li>
+  </ul>
+
+  <h2>Information Clipper sends to TikTok</h2>
+  <ul>
+    <li><b>To connect, refresh or disconnect:</b> the sign-in data TikTok's login requires. This is the app's own client key and secret, the one-time code and verifier, and your tokens.</li>
+    <li><b>To show the post form and check posts:</b> requests for the information listed above.</li>
+    <li><b>Only after you click Post to TikTok or Send to TikTok inbox:</b>
+      <ul>
+        <li>the video file you selected, along with its size and how it's split into chunks;</li>
+        <li>for direct posts, also: the caption you entered (exactly as typed), your privacy choice, your interaction settings (comments, duets, stitches), any branded-content disclosure, and the AI-generated content label if you ticked it.</li>
+      </ul>
+      Drafts sent to your inbox carry only the video. You add everything else in the TikTok app.</li>
+  </ul>
+
+  <h2>Other services Clipper transmits data to</h2>
+  <ul>
+    <li><b>Google / YouTube</b>, only if you connect a YouTube channel. Clipper sends the videos and details you choose to upload, and reads your channel name and your videos' status. This is a separate connection under Google's terms.</li>
+    <li><b>Cloudflare</b>, only if you turn on phone access in Clipper's settings.
+      <ul>
+        <li>Your phone then reaches the app on your computer through a Cloudflare tunnel, protected by a password you hold.</li>
+        <li>Everything you view or do in Clipper on your phone passes through Cloudflare's network, including TikTok post status and post settings.</li>
+        <li>Connecting or disconnecting your TikTok account is only possible on the computer itself, never through the phone link.</li>
+      </ul></li>
+    <li><b>Hugging Face:</b> the first time you use transcription, Clipper downloads the speech-recognition model from Hugging Face. No recordings or personal data are sent. Transcription runs on your computer.</li>
+  </ul>
+
+  <h2>Where it's stored</h2>
+  <ul>
+    <li><b>TikTok refresh token:</b> stored in your computer's macOS Keychain. If the Keychain isn't available, it goes in a file that only your user account can read. Access tokens are kept in memory only.</li>
+    <li><b>Post history and account details:</b> post history (caption, settings, status and IDs) and the account details above are kept in a local database inside Clipper's project folder (<code>work/tiktok</code>). The folder and its files are set so only your user account can read them.</li>
+    <li><b>Backups:</b> anything on your computer may also be copied by backups you run, such as Time Machine.</li>
+    <li><b>The operator:</b> has no copy of any of this.</li>
+  </ul>
+
+  <h2>How it's used</h2>
+  <ul>
+    <li><b>Only to run Clipper's features:</b> TikTok data is used only to show which account a post goes to, to apply your account's posting settings, to send the posts you confirm, and to show their status.</li>
+    <li><b>Never for anything else:</b> it isn't used for advertising, profiling or any other purpose.</li>
+    <li><b>Your tags stay yours:</b> Clipper's own "Posted to" tags are set only by you. TikTok status never changes them.</li>
+  </ul>
+
+  <h2>Retention and deletion</h2>
+  <ul>
+    <li><b>Disconnect:</b> <b>Disconnect</b> in Clipper's settings asks TikTok to revoke Clipper's access. It then deletes the stored token and the connected-account details from your computer either way. The post history keeps the TikTok username each post went to.
+      <ul>
+        <li>If TikTok can't be reached at that moment, also remove Clipper's access in TikTok's app settings.</li>
+      </ul></li>
+    <li><b>Post history:</b> the post history stays until you delete it. You can remove single entries in Clipper, or delete the <code>work/tiktok</code> folder to remove all of it.</li>
+    <li><b>Posts on TikTok:</b> deleting data in Clipper doesn't delete anything on TikTok. Manage your posts in the TikTok app.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Clipper isn't directed at children under 13, and the operator doesn't knowingly collect their information. Clipper itself collects nothing to the operator.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:mauwi001@gmail.com">mauwi001@gmail.com</a></p>
+</main>
+<footer>
+  <span>© 2026 Mauwi001</span>
+  <a href="index.html">Home</a>
+  <a href="terms.html">Terms of Service</a>
+</footer>
+</body>
+</html>
